@@ -1,0 +1,1 @@
+# This is my first frontend amazon clone.I developed it by using HTML and CSS.
